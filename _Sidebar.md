@@ -8,3 +8,5 @@
     * [代碼打包下載](https://github.com/its-django/mysite/wiki/範例碼#代碼打包下載)
 * [勘誤](https://github.com/its-django/mysite/wiki/勘誤) 
 * [好評](https://github.com/its-django/mysite/wiki/好評)
+
+<img src="https://github.com/its-django/mysite/blob/master/cover.jpg" width="100px"/>
