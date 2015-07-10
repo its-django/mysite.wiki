@@ -9,5 +9,5 @@
     * [代碼打包下載](https://github.com/its-django/mysite/wiki/範例碼#代碼打包下載)
 * [社群與互動](https://github.com/its-django/mysite/wiki/社群與互動)
 * [勘誤](https://github.com/its-django/mysite/wiki/勘誤)
-  * [錯字勘誤總表](https://github.com/its-django/mysite/wiki/勘誤/#錯字勘誤總表) 
+  * [錯漏多字勘誤總表](https://github.com/its-django/mysite/wiki/勘誤/#錯字勘誤總表) 
 * [好評](https://github.com/its-django/mysite/wiki/好評)
