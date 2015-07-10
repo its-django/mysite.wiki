@@ -1,1 +1,1 @@
-
+<img src="https://github.com/its-django/mysite/blob/master/cover.jpg" width="150px"/>
