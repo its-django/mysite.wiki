@@ -7,5 +7,6 @@ It's Django 書本專頁 <img src="https://github.com/its-django/mysite/blob/mas
     * [範例碼分支架構](https://github.com/its-django/mysite/wiki/範例碼#範例碼分支架構)
     * [使用git下載與操作](https://github.com/its-django/mysite/wiki/範例碼#使用git下載與操作)
     * [代碼打包下載](https://github.com/its-django/mysite/wiki/範例碼#代碼打包下載)
+* [社群與互動](https://github.com/its-django/mysite/wiki/社群與互動)
 * [勘誤](https://github.com/its-django/mysite/wiki/勘誤) 
 * [好評](https://github.com/its-django/mysite/wiki/好評)
