@@ -9,4 +9,4 @@
 * [勘誤](https://github.com/its-django/mysite/wiki/勘誤) 
 * [好評](https://github.com/its-django/mysite/wiki/好評)
 
-<img src="https://github.com/its-django/mysite/blob/master/cover.jpg" width="100px"/>
+<img src="https://github.com/its-django/mysite/blob/master/cover.jpg" width="40px"/>
