@@ -6,4 +6,4 @@
     * [代碼打包下載](https://github.com/its-django/mysite/wiki/Example-Code#代碼打包下載)
 * [勘誤](https://github.com/its-django/mysite/wiki/Errata#勘誤) 
 * [如何取得本書](#如何取得本書)
-* [好評](#好評)
+* [好評](https://github.com/its-django/mysite/wiki/Comment#好評)
