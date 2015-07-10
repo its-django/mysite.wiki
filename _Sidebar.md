@@ -2,6 +2,7 @@
 * [wiki首頁](https://github.com/its-django/mysite/wiki/)
 * [本書資訊](https://github.com/its-django/mysite/wiki/本書資訊)
   * [如何取得本書](https://github.com/its-django/mysite/wiki/本書資訊#如何取得本書)
+  * [作者介紹](https://github.com/its-django/mysite/wiki/本書資訊#作者介紹)
 * [範例碼](https://github.com/its-django/mysite/wiki/範例碼)
   * [適用版本](https://github.com/its-django/mysite/wiki/範例碼#適用版本)
   * [使用說明](https://github.com/its-django/mysite/wiki/範例碼#使用說明)
