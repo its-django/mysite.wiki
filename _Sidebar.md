@@ -12,5 +12,5 @@
 * [勘誤](https://github.com/its-django/mysite/wiki/勘誤)
   * [錯漏多字勘誤總表](https://github.com/its-django/mysite/wiki/勘誤/#錯字勘誤總表)
 * [學習資源](https://github.com/its-django/mysite/wiki/學習資源)
-  * [錯漏多字勘誤總表](https://github.com/its-django/mysite/wiki/學習資源/#部落格教學) 
+  * [部落格教學](https://github.com/its-django/mysite/wiki/學習資源/#部落格教學) 
 * [好評](https://github.com/its-django/mysite/wiki/好評)
