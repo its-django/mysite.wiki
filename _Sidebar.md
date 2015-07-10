@@ -1,4 +1,4 @@
-* <img src="https://github.com/its-django/mysite/blob/master/cover.jpg" width="40px"/>
+It's Django <img src="https://github.com/its-django/mysite/blob/master/cover.jpg" width="40px"/>
 * [本書資訊](https://github.com/its-django/mysite/wiki/本書資訊)
   * [如何取得本書](https://github.com/its-django/mysite/wiki/本書資訊#如何取得本書)
 * [範例碼](https://github.com/its-django/mysite/wiki/範例碼)
