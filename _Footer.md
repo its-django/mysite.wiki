@@ -1,1 +1,1 @@
-[寄信給作者](http://dokelung@gmail.com)
+最近更新日期:2015.07.11
