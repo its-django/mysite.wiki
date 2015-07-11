@@ -1,1 +1,1 @@
-[寄信給作者](dokelung@gmail.com)
+[寄信給作者](http://dokelung@gmail.com)
